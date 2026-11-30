@@ -1,0 +1,6 @@
+{
+  "name": "Global Internet Architecture Simulator",
+  "description": "Simulasi 3D interaktif arsitektur internet global dari perangkat pengguna, jaringan akses 5G/ISP, DNS resolver, core backbone IXP, kabel fiber bawah laut, satelit LEO, hingga Hyperscale Data Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
